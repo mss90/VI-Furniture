@@ -1,0 +1,249 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --gold: #d6b56b;
+  --gold-soft: #f3d57e;
+  --ink: #070707;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--ink);
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(214, 181, 107, 0.10), transparent 60%),
+    radial-gradient(900px 700px at -10% 30%, rgba(214, 181, 107, 0.06), transparent 60%),
+    #070707;
+  min-height: 100vh;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+::selection {
+  background: rgba(214, 181, 107, 0.35);
+  color: #fff;
+}
+
+/* Custom cursor */
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--gold);
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: difference;
+  transition: width 0.2s ease, height 0.2s ease;
+}
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid rgba(214, 181, 107, 0.7);
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+  transition: width 0.25s ease, height 0.25s ease, opacity 0.3s ease;
+  backdrop-filter: blur(2px);
+}
+@media (hover: none) {
+  body { cursor: auto; }
+  .cursor-dot, .cursor-ring { display: none; }
+}
+
+/* Aurora / gradient mesh */
+.aurora {
+  position: absolute;
+  inset: -10% -10% -10% -10%;
+  filter: blur(80px);
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 0;
+}
+.aurora::before, .aurora::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  mix-blend-mode: screen;
+}
+.aurora::before {
+  width: 60vw;
+  height: 60vw;
+  top: -10%;
+  left: 60%;
+  background: radial-gradient(circle, rgba(214,181,107,0.55), transparent 60%);
+  animation: floatSlow 14s ease-in-out infinite;
+}
+.aurora::after {
+  width: 50vw;
+  height: 50vw;
+  top: 30%;
+  left: -10%;
+  background: radial-gradient(circle, rgba(154,86,46,0.45), transparent 60%);
+  animation: floatSlow 18s ease-in-out infinite reverse;
+}
+
+/* Grain */
+.grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  z-index: 1;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.7 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* Glass card */
+.glass {
+  background: linear-gradient(135deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.07);
+  backdrop-filter: blur(12px) saturate(1.2);
+}
+.glass-strong {
+  background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.015));
+  border: 1px solid rgba(214,181,107,0.18);
+  backdrop-filter: blur(18px) saturate(1.3);
+}
+
+/* Shimmer text */
+.shimmer-text {
+  background: linear-gradient(90deg, #fff 0%, #d6b56b 40%, #fff 60%, #d6b56b 100%);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 6s linear infinite;
+}
+
+/* Gold gradient text */
+.gold-text {
+  background: linear-gradient(135deg, #f7e4a4 0%, #d6b56b 50%, #a98238 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hairline divider */
+.hairline {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(214,181,107,0.5), transparent);
+}
+
+/* Underline link */
+.fancy-link {
+  position: relative;
+}
+.fancy-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+.fancy-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* Reveal on scroll - handled via framer-motion */
+
+/* Hide scrollbar on horizontal scrollers */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+/* Image hover treatments */
+.tile {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 6px;
+}
+.tile img {
+  transition: transform 1.2s cubic-bezier(0.2, 0.9, 0.2, 1), filter 0.6s ease;
+  will-change: transform;
+}
+.tile:hover img {
+  transform: scale(1.06);
+  filter: brightness(1.05) saturate(1.1);
+}
+.tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.55), transparent 50%);
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+/* Marquee */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 50s linear infinite;
+}
+
+/* Accessibility: respect users who don't want motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  body { cursor: auto !important; }
+  .cursor-dot, .cursor-ring { display: none !important; }
+  .aurora::before, .aurora::after { animation: none !important; }
+  .marquee-track { animation: none !important; }
+}
+
+/* Visible focus rings for keyboard users (cursor: none hides default) */
+:focus-visible {
+  outline: 1px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 1px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* Skip-to-content link for screen readers */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  background: var(--ink);
+  color: var(--gold);
+  padding: 12px 20px;
+  border-radius: 6px;
+  border: 1px solid rgba(214,181,107,0.4);
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  z-index: 9999;
+  transition: top 0.2s ease;
+}
+.skip-link:focus {
+  top: 1rem;
+}

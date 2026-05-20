@@ -1,0 +1,2981 @@
+{
+  "kept": [
+    "DYj7bYvD2xs",
+    "DYhB-h2FWTL",
+    "DYexySNmh0f",
+    "DYZTm3rCPVo",
+    "DYY_Ef-iLCp",
+    "DVO58yEDlzF",
+    "DVJwHs2DtY3",
+    "DSYCOuVju7C"
+  ],
+  "audit": [
+    {
+      "shortcode": "DYj7bYvD2xs",
+      "showcase": true,
+      "image_audit": [
+        {
+          "image": "/content/posts/3901223068962352236_3901223042068465686.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 0.00668,
+            "white_pct": 0.00812,
+            "sat_avg": 0.1047
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901223068962352236_3901223042102037198.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0098,
+            "white_pct": 0.00708,
+            "sat_avg": 0.2593
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901223068962352236_3901223042160781544.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 0.00671,
+            "white_pct": 0.01901,
+            "sat_avg": 0.2928
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901223068962352236_3901223042387226679.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00806,
+            "white_pct": 0.01448,
+            "sat_avg": 0.2775
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901223068962352236_3901223042521456499.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0091,
+            "white_pct": 0.0103,
+            "sat_avg": 0.2474
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901223068962352236_3901223042596967164.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01997,
+            "white_pct": 0.03134,
+            "sat_avg": 0.1714
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901223068962352236_3901223042705995936.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01104,
+            "white_pct": 0.00769,
+            "sat_avg": 0.2458
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901223068962352236_3901223042739582546.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 0.00724,
+            "white_pct": 0.00713,
+            "sat_avg": 0.1462
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901223068962352236_3901223042764751448.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0151,
+            "white_pct": 0.00749,
+            "sat_avg": 0.2072
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901223068962352236_3901223042823434039.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00859,
+            "white_pct": 0.01097,
+            "sat_avg": 0.2571
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYjm2EkjAHn",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3901132543760269799_3901132522302212033.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01483,
+            "white_pct": 0.06369,
+            "sat_avg": 0.2133
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901132543760269799_3901132522662937521.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01699,
+            "white_pct": 0.02716,
+            "sat_avg": 0.1438
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901132543760269799_3901132522948156629.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01738,
+            "white_pct": 0.03184,
+            "sat_avg": 0.0805
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901132543760269799_3901132523174665479.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0188,
+            "white_pct": 0.01209,
+            "sat_avg": 0.2661
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901132543760269799_3901132523275297139.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01179,
+            "white_pct": 0.02696,
+            "sat_avg": 0.1529
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901132543760269799_3901132523518572197.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01896,
+            "white_pct": 0.01401,
+            "sat_avg": 0.1007
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901132543760269799_3901132523535341147.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01468,
+            "white_pct": 0.01978,
+            "sat_avg": 0.1143
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901132543760269799_3901132523560523261.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02105,
+            "white_pct": 0.01372,
+            "sat_avg": 0.2521
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901132543760269799_3901132523854118460.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01348,
+            "white_pct": 0.01572,
+            "sat_avg": 0.1297
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901132543760269799_3901132523896069764.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01868,
+            "white_pct": 0.01669,
+            "sat_avg": 0.2037
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYjcdNLj0AD",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3901086854552698883_3901086828522849778.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01534,
+            "white_pct": 0.01848,
+            "sat_avg": 0.2265
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901086854552698883_3901086828690652446.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01522,
+            "white_pct": 0.01974,
+            "sat_avg": 0.3607
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901086854552698883_3901086828841618204.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0168,
+            "white_pct": 0.02789,
+            "sat_avg": 0.1589
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901086854552698883_3901086828925544816.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01407,
+            "white_pct": 0.06606,
+            "sat_avg": 0.2223
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901086854552698883_3901086828967472732.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01474,
+            "white_pct": 0.02119,
+            "sat_avg": 0.1468
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901086854552698883_3901086828975827793.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01653,
+            "white_pct": 0.04203,
+            "sat_avg": 0.147
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901086854552698883_3901086829101664946.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01795,
+            "white_pct": 0.01673,
+            "sat_avg": 0.2497
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901086854552698883_3901086829252652905.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01616,
+            "white_pct": 0.0161,
+            "sat_avg": 0.2171
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901086854552698883_3901086829370085737.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01595,
+            "white_pct": 0.0139,
+            "sat_avg": 0.3554
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901086854552698883_3901086829571450968.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01553,
+            "white_pct": 0.01354,
+            "sat_avg": 0.164
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYjSTZkjZQh",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3901042200197043233_3901042176381778654.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01851,
+            "white_pct": 0.00693,
+            "sat_avg": 0.1656
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901042200197043233_3901042176381792186.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01532,
+            "white_pct": 0.04298,
+            "sat_avg": 0.0888
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901042200197043233_3901042176583077684.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01789,
+            "white_pct": 0.00679,
+            "sat_avg": 0.1989
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901042200197043233_3901042176583086867.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02266,
+            "white_pct": 0.01822,
+            "sat_avg": 0.1621
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901042200197043233_3901042176843166818.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01664,
+            "white_pct": 0.00326,
+            "sat_avg": 0.261
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901042200197043233_3901042177086427332.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01965,
+            "white_pct": 0.01267,
+            "sat_avg": 0.2133
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901042200197043233_3901042177581383534.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01919,
+            "white_pct": 0.05414,
+            "sat_avg": 0.2602
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901042200197043233_3901042177749095139.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01638,
+            "white_pct": 0.01608,
+            "sat_avg": 0.1939
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901042200197043233_3901042177774273971.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01681,
+            "white_pct": 0.01912,
+            "sat_avg": 0.1685
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3901042200197043233_3901042178697015853.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02901,
+            "white_pct": 0.07913,
+            "sat_avg": 0.3057
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYhWqABASmr",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3900498395537680811_3900498368400575411.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0167,
+            "white_pct": 0.00929,
+            "sat_avg": 0.2779
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900498395537680811_3900498368694147414.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00836,
+            "white_pct": 0.08816,
+            "sat_avg": 0.1269
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900498395537680811_3900498368887072270.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00975,
+            "white_pct": 0.01088,
+            "sat_avg": 0.3658
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900498395537680811_3900498369625274373.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01269,
+            "white_pct": 0.01062,
+            "sat_avg": 0.1676
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900498395537680811_3900498369650467163.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01164,
+            "white_pct": 0.00494,
+            "sat_avg": 0.3111
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900498395537680811_3900498369717578430.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02415,
+            "white_pct": 0.03164,
+            "sat_avg": 0.2935
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900498395537680811_3900498369725987307.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01407,
+            "white_pct": 0.10479,
+            "sat_avg": 0.1112
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900498395537680811_3900498369742721791.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01036,
+            "white_pct": 0.06483,
+            "sat_avg": 0.1194
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900498395537680811_3900498370103462687.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01937,
+            "white_pct": 0.02694,
+            "sat_avg": 0.1611
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900498395537680811_3900498370388668381.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01729,
+            "white_pct": 0.01811,
+            "sat_avg": 0.1391
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYhB-h2FWTL",
+      "showcase": true,
+      "image_audit": [
+        {
+          "image": "/content/posts/3900407447274480843_3900407422955938488.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01133,
+            "white_pct": 0.01127,
+            "sat_avg": 0.3687
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900407447274480843_3900407422964269622.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01276,
+            "white_pct": 0.01243,
+            "sat_avg": 0.2407
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900407447274480843_3900407423543142220.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01952,
+            "white_pct": 0.00858,
+            "sat_avg": 0.3578
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900407447274480843_3900407423576655408.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01296,
+            "white_pct": 0.00919,
+            "sat_avg": 0.2503
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900407447274480843_3900407423643758053.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01269,
+            "white_pct": 0.01251,
+            "sat_avg": 0.1778
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900407447274480843_3900407423643764067.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 0.00772,
+            "white_pct": 0.07857,
+            "sat_avg": 0.2337
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900407447274480843_3900407423685719253.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01276,
+            "white_pct": 0.03058,
+            "sat_avg": 0.1948
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900407447274480843_3900407423694140128.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01396,
+            "white_pct": 0.02835,
+            "sat_avg": 0.1749
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900407447274480843_3900407424080010500.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01271,
+            "white_pct": 0.02231,
+            "sat_avg": 0.3059
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900407447274480843_3900407424969154478.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.05337,
+            "white_pct": 0.03957,
+            "sat_avg": 0.2447
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYgtcDPgar1",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3900317117022579445_3900317086823606249.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02236,
+            "white_pct": 0.07854,
+            "sat_avg": 0.2368
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900317117022579445_3900317087276569983.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.022,
+            "white_pct": 0.05996,
+            "sat_avg": 0.201
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900317117022579445_3900317087343703187.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01799,
+            "white_pct": 0.01153,
+            "sat_avg": 0.206
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900317117022579445_3900317087595348774.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01873,
+            "white_pct": 0.045,
+            "sat_avg": 0.1728
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900317117022579445_3900317087763115867.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01378,
+            "white_pct": 0.15987,
+            "sat_avg": 0.2281
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900317117022579445_3900317087821799320.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02066,
+            "white_pct": 0.00571,
+            "sat_avg": 0.3445
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900317117022579445_3900317088014737179.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01268,
+            "white_pct": 0.05587,
+            "sat_avg": 0.1657
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900317117022579445_3900317088316783277.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02114,
+            "white_pct": 0.01494,
+            "sat_avg": 0.3564
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900317117022579445_3900317088568390069.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02683,
+            "white_pct": 0.05051,
+            "sat_avg": 0.1582
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3900317117022579445_3900317088979468586.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02121,
+            "white_pct": 0.02045,
+            "sat_avg": 0.0873
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYexySNmh0f",
+      "showcase": true,
+      "image_audit": [
+        {
+          "image": "/content/posts/3899773287157865759_3899773261681697156.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 0.00768,
+            "white_pct": 0.01915,
+            "sat_avg": 0.2051
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899773287157865759_3899773261807532226.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01336,
+            "white_pct": 0.08896,
+            "sat_avg": 0.1301
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899773287157865759_3899773261916578640.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00809,
+            "white_pct": 0.022,
+            "sat_avg": 0.2252
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899773287157865759_3899773261941766479.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01332,
+            "white_pct": 0.01515,
+            "sat_avg": 0.3411
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899773287157865759_3899773262235351962.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01256,
+            "white_pct": 0.01768,
+            "sat_avg": 0.1895
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899773287157865759_3899773262327615228.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01409,
+            "white_pct": 0.04971,
+            "sat_avg": 0.1624
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899773287157865759_3899773262386313069.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01554,
+            "white_pct": 0.02158,
+            "sat_avg": 0.3209
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899773287157865759_3899773262470195576.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00896,
+            "white_pct": 0.01024,
+            "sat_avg": 0.3119
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899773287157865759_3899773262654799785.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01317,
+            "white_pct": 0.07578,
+            "sat_avg": 0.1689
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899773287157865759_3899773262822562037.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01143,
+            "white_pct": 0.01419,
+            "sat_avg": 0.2322
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYedKwPDkxE",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3899682609685220420_3899682583412102251.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00894,
+            "white_pct": 0.02021,
+            "sat_avg": 0.2139
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899682609685220420_3899682583470808340.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00912,
+            "white_pct": 0.0507,
+            "sat_avg": 0.1661
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899682609685220420_3899682583479218760.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02704,
+            "white_pct": 0.01744,
+            "sat_avg": 0.3194
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899682609685220420_3899682583563112584.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01479,
+            "white_pct": 0.01807,
+            "sat_avg": 0.1995
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899682609685220420_3899682583655404043.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02885,
+            "white_pct": 0.03907,
+            "sat_avg": 0.3289
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899682609685220420_3899682583898657889.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01429,
+            "white_pct": 0.01574,
+            "sat_avg": 0.1489
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899682609685220420_3899682584049634614.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.03571,
+            "white_pct": 0.02587,
+            "sat_avg": 0.2138
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899682609685220420_3899682584192246510.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02111,
+            "white_pct": 0.02329,
+            "sat_avg": 0.1701
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899682609685220420_3899682584410377356.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0119,
+            "white_pct": 0.0844,
+            "sat_avg": 0.156
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899682609685220420_3899682585106587909.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01249,
+            "white_pct": 0.01269,
+            "sat_avg": 0.2627
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYeIkM5mp2T",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3899591999474015635_3899591974014556175.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01307,
+            "white_pct": 0.01116,
+            "sat_avg": 0.407
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899591999474015635_3899591974106826997.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00977,
+            "white_pct": 0.04568,
+            "sat_avg": 0.1942
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899591999474015635_3899591974173989172.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01084,
+            "white_pct": 0.01578,
+            "sat_avg": 0.0963
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899591999474015635_3899591974392056465.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01752,
+            "white_pct": 0.04078,
+            "sat_avg": 0.1679
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899591999474015635_3899591974601772419.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0104,
+            "white_pct": 0.02197,
+            "sat_avg": 0.0953
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899591999474015635_3899591974618531091.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01432,
+            "white_pct": 0.01565,
+            "sat_avg": 0.1428
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899591999474015635_3899591974928921093.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01847,
+            "white_pct": 0.02056,
+            "sat_avg": 0.1727
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899591999474015635_3899591974962469392.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01276,
+            "white_pct": 0.01564,
+            "sat_avg": 0.2399
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899591999474015635_3899591975012853425.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01254,
+            "white_pct": 0.01806,
+            "sat_avg": 0.2477
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3899591999474015635_3899591975105114688.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00922,
+            "white_pct": 0.00471,
+            "sat_avg": 0.2571
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYb4cKtjQYg",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3898958128670901792_3898958105929418750.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02036,
+            "white_pct": 0.02267,
+            "sat_avg": 0.1766
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898958128670901792_3898958106038471652.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01866,
+            "white_pct": 0.01029,
+            "sat_avg": 0.225
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898958128670901792_3898958106189474831.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00891,
+            "white_pct": 0.00452,
+            "sat_avg": 0.352
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898958128670901792_3898958106197879640.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02259,
+            "white_pct": 0.01181,
+            "sat_avg": 0.1235
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898958128670901792_3898958106315278214.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.02017,
+            "white_pct": 0.01896,
+            "sat_avg": 0.1763
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898958128670901792_3898958106650835043.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01478,
+            "white_pct": 0.0319,
+            "sat_avg": 0.2373
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898958128670901792_3898958107321895774.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01206,
+            "white_pct": 0.01557,
+            "sat_avg": 0.2494
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898958128670901792_3898958107380620241.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0123,
+            "white_pct": 0.13344,
+            "sat_avg": 0.1321
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898958128670901792_3898958107405787237.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01327,
+            "white_pct": 0.00867,
+            "sat_avg": 0.2356
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898958128670901792_3898958108714464666.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0127,
+            "white_pct": 0.04896,
+            "sat_avg": 0.1929
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYbj1SWiIjT",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3898867495884851411_3898867425705756769.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0137,
+            "white_pct": 0.03984,
+            "sat_avg": 0.185
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898867495884851411_3898867425948998122.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01121,
+            "white_pct": 0.01261,
+            "sat_avg": 0.458
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": true,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898867495884851411_3898867426183887201.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01937,
+            "white_pct": 0.03957,
+            "sat_avg": 0.1842
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898867495884851411_3898867426200710494.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00877,
+            "white_pct": 0.01185,
+            "sat_avg": 0.2134
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898867495884851411_3898867426334897789.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01249,
+            "white_pct": 0.07227,
+            "sat_avg": 0.2815
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898867495884851411_3898867427308010605.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01392,
+            "white_pct": 0.01575,
+            "sat_avg": 0.2445
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898867495884851411_3898867428348191196.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01646,
+            "white_pct": 0.0129,
+            "sat_avg": 0.2645
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898867495884851411_3898867428440472099.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01542,
+            "white_pct": 0.01345,
+            "sat_avg": 0.1725
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898867495884851411_3898867429623257872.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01376,
+            "white_pct": 0.42135,
+            "sat_avg": 0.1181
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": true
+          }
+        },
+        {
+          "image": "/content/posts/3898867495884851411_3898867433381342192.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00893,
+            "white_pct": 0.07072,
+            "sat_avg": 0.236
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYZTm3rCPVo",
+      "showcase": true,
+      "image_audit": [
+        {
+          "image": "/content/posts/3898233186467509608_3898233112026967911.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 0.00774,
+            "white_pct": 0.03369,
+            "sat_avg": 0.2401
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898233186467509608_3898233112404443474.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0171,
+            "white_pct": 0.0172,
+            "sat_avg": 0.2948
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898233186467509608_3898233112513538309.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0211,
+            "white_pct": 0.00698,
+            "sat_avg": 0.2928
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898233186467509608_3898233112589013283.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 0.00796,
+            "white_pct": 0.01886,
+            "sat_avg": 0.1644
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898233186467509608_3898233112698063311.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01011,
+            "white_pct": 0.01525,
+            "sat_avg": 0.186
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898233186467509608_3898233113411110974.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01177,
+            "white_pct": 0.06729,
+            "sat_avg": 0.0782
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898233186467509608_3898233113696307379.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01137,
+            "white_pct": 0.0132,
+            "sat_avg": 0.3061
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898233186467509608_3898233114140912255.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01675,
+            "white_pct": 0.01858,
+            "sat_avg": 0.1737
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898233186467509608_3898233115885720464.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01145,
+            "white_pct": 0.0221,
+            "sat_avg": 0.1348
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898233186467509608_3898233118670722163.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0096,
+            "white_pct": 0.03579,
+            "sat_avg": 0.2654
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYY_Ef-iLCp",
+      "showcase": true,
+      "image_audit": [
+        {
+          "image": "/content/posts/3898142863632412841_3898142797580523877.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0169,
+            "white_pct": 0.02617,
+            "sat_avg": 0.1641
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898142863632412841_3898142798134133937.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01286,
+            "white_pct": 0.01265,
+            "sat_avg": 0.4514
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": true,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898142863632412841_3898142798520052123.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.03069,
+            "white_pct": 0.02659,
+            "sat_avg": 0.1696
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898142863632412841_3898142798738124330.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01344,
+            "white_pct": 0.05409,
+            "sat_avg": 0.1615
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898142863632412841_3898142798746540934.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01686,
+            "white_pct": 0.03411,
+            "sat_avg": 0.2352
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898142863632412841_3898142798880764466.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01623,
+            "white_pct": 0.03233,
+            "sat_avg": 0.263
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898142863632412841_3898142799568585362.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01388,
+            "white_pct": 0.02838,
+            "sat_avg": 0.2135
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898142863632412841_3898142799602128557.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01691,
+            "white_pct": 0.01361,
+            "sat_avg": 0.2831
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898142863632412841_3898142799929336559.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 0.00725,
+            "white_pct": 0.05425,
+            "sat_avg": 0.0906
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3898142863632412841_3898142800382308470.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01718,
+            "white_pct": 0.01222,
+            "sat_avg": 0.2825
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYXDh8BD1Tx",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3897599528837010673_3897599503293691382.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01375,
+            "white_pct": 0.01176,
+            "sat_avg": 0.2021
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897599528837010673_3897599503545379070.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.023,
+            "white_pct": 0.03963,
+            "sat_avg": 0.208
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897599528837010673_3897599503604094723.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01068,
+            "white_pct": 0.03368,
+            "sat_avg": 0.3749
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897599528837010673_3897599503612492473.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01222,
+            "white_pct": 0.00594,
+            "sat_avg": 0.32
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897599528837010673_3897599503646051736.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01671,
+            "white_pct": 0.01993,
+            "sat_avg": 0.2362
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897599528837010673_3897599503805390141.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01249,
+            "white_pct": 0.00983,
+            "sat_avg": 0.2519
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897599528837010673_3897599504006734752.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01766,
+            "white_pct": 0.0085,
+            "sat_avg": 0.2158
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897599528837010673_3897599504090647945.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01956,
+            "white_pct": 0.01584,
+            "sat_avg": 0.2661
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897599528837010673_3897599504132546449.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01859,
+            "white_pct": 0.0348,
+            "sat_avg": 0.2653
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897599528837010673_3897599504199706597.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01704,
+            "white_pct": 0.05908,
+            "sat_avg": 0.2654
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYWu4eEjxVC",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3897508718254691650_3897508689532133314.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01522,
+            "white_pct": 0.05284,
+            "sat_avg": 0.2163
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897508718254691650_3897508689850896070.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01566,
+            "white_pct": 0.03757,
+            "sat_avg": 0.1276
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897508718254691650_3897508690127737022.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01337,
+            "white_pct": 0.09176,
+            "sat_avg": 0.2149
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897508718254691650_3897508690211587869.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01862,
+            "white_pct": 0.00962,
+            "sat_avg": 0.2486
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897508718254691650_3897508690320669199.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01868,
+            "white_pct": 0.02058,
+            "sat_avg": 0.2158
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897508718254691650_3897508690329015758.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0128,
+            "white_pct": 0.02162,
+            "sat_avg": 0.1421
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897508718254691650_3897508690371013005.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01198,
+            "white_pct": 0.01329,
+            "sat_avg": 0.1644
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897508718254691650_3897508690421313105.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0153,
+            "white_pct": 0.01071,
+            "sat_avg": 0.0722
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897508718254691650_3897508690530369786.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01941,
+            "white_pct": 0.02208,
+            "sat_avg": 0.1408
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897508718254691650_3897508690656179428.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01189,
+            "white_pct": 0.01934,
+            "sat_avg": 0.1693
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYWaQEJjduE",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3897417980711918468_3897417960327598826.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01487,
+            "white_pct": 0.00764,
+            "sat_avg": 0.3289
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897417980711918468_3897417960377887273.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01396,
+            "white_pct": 0.012,
+            "sat_avg": 0.1808
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897417980711918468_3897417961090921433.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01372,
+            "white_pct": 0.00797,
+            "sat_avg": 0.274
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897417980711918468_3897417961132892027.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0193,
+            "white_pct": 0.05122,
+            "sat_avg": 0.2515
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897417980711918468_3897417961191582315.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01941,
+            "white_pct": 0.01541,
+            "sat_avg": 0.4055
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897417980711918468_3897417961443230316.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01852,
+            "white_pct": 0.01136,
+            "sat_avg": 0.2817
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897417980711918468_3897417961493602391.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01606,
+            "white_pct": 0.03727,
+            "sat_avg": 0.0864
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897417980711918468_3897417961913019672.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01614,
+            "white_pct": 0.04992,
+            "sat_avg": 0.1626
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897417980711918468_3897417962173068660.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01565,
+            "white_pct": 0.03086,
+            "sat_avg": 0.2615
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3897417980711918468_3897417962768674572.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01165,
+            "white_pct": 0.01391,
+            "sat_avg": 0.1712
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYUepMuGnkE",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3896874350134589700_3896874320346653835.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01438,
+            "white_pct": 0.01542,
+            "sat_avg": 0.2058
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896874350134589700_3896874320438928338.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01314,
+            "white_pct": 0.01873,
+            "sat_avg": 0.1976
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896874350134589700_3896874320581551996.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01507,
+            "white_pct": 0.00938,
+            "sat_avg": 0.1566
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896874350134589700_3896874320682212841.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.0163,
+            "white_pct": 0.01014,
+            "sat_avg": 0.2355
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896874350134589700_3896874320749284510.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01322,
+            "white_pct": 0.01394,
+            "sat_avg": 0.3199
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896874350134589700_3896874320774471093.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01785,
+            "white_pct": 0.01244,
+            "sat_avg": 0.2521
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896874350134589700_3896874320933857976.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01357,
+            "white_pct": 0.01799,
+            "sat_avg": 0.1835
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896874350134589700_3896874321151959336.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01389,
+            "white_pct": 0.02617,
+            "sat_avg": 0.2153
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896874350134589700_3896874321160335295.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01866,
+            "white_pct": 0.01276,
+            "sat_avg": 0.2674
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896874350134589700_3896874321370048849.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01983,
+            "white_pct": 0.01348,
+            "sat_avg": 0.2705
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DYUKDasjcXe",
+      "showcase": false,
+      "image_audit": [
+        {
+          "image": "/content/posts/3896783792870639070_3896783768510116296.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01556,
+            "white_pct": 0.01586,
+            "sat_avg": 0.1478
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896783792870639070_3896783769558681060.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01593,
+            "white_pct": 0.00898,
+            "sat_avg": 0.2502
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896783792870639070_3896783769625817385.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01833,
+            "white_pct": 0.01621,
+            "sat_avg": 0.3552
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896783792870639070_3896783769676138139.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.01396,
+            "white_pct": 0.05273,
+            "sat_avg": 0.1966
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3896783792870639070_3896783771244805599.jpg",
+          "ok": true,
+          "is_editorial": false,
+          "score": {
+            "red_pct": 0.00889,
+            "white_pct": 0.03097,
+            "sat_avg": 0.2192
+          },
+          "flags": {
+            "promo_red": true,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DVO58yEDlzF",
+      "showcase": true,
+      "image_audit": [
+        {
+          "image": "/content/posts/3841262397768490181.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 5e-05,
+            "white_pct": 0.00761,
+            "sat_avg": 0.2037
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DVJwHs2DtY3",
+      "showcase": true,
+      "image_audit": [
+        {
+          "image": "/content/posts/3839811792730510903_3839811447707016943.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 7e-05,
+            "white_pct": 0.0023,
+            "sat_avg": 0.239
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        },
+        {
+          "image": "/content/posts/3839811792730510903_3839811452547258067.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 3e-05,
+            "white_pct": 0.00014,
+            "sat_avg": 0.236
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    },
+    {
+      "shortcode": "DSYCOuVju7C",
+      "showcase": true,
+      "image_audit": [
+        {
+          "image": "/content/posts/3789788894351781570.jpg",
+          "ok": true,
+          "is_editorial": true,
+          "score": {
+            "red_pct": 1e-05,
+            "white_pct": 0.0012,
+            "sat_avg": 0.1926
+          },
+          "flags": {
+            "promo_red": false,
+            "too_graphic": false,
+            "too_white": false
+          }
+        }
+      ]
+    }
+  ]
+}

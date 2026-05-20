@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp.*
+.yarn/
+
+# Build artifacts
+site/dist/
+*.tsbuildinfo
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python tooling
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Scraping intermediate artifacts (JPGs replaced by WebP; per-image metadata is one-off)
+site/public/content/posts/*.jpg
+site/public/content/posts/*.jpeg
+site/public/content/posts/*.json
+site/public/content/profile.jpg
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vercel
+.vercel/
